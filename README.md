@@ -1,6 +1,6 @@
 <h1><sub><img src="https://github.com/RadhikaDeshpande1010/icon-library/blob/main/python-icon/python-icon.png" height="30" width="30"></sub> String Analysis Toolkit</h1>
 
-<img src="https://github.com/RadhikaDeshpande1010/oop-marketing-campaigns-python/blob/main/marketing%20campaignss%20oops%20fundamentals.png">
+<img src="https://github.com/RadhikaDeshpande1010/string-analysis-toolkit/blob/main/String%20Analysis%20Toolkit.png">
 
 ## 📌 Project Overview
 
